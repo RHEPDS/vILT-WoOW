@@ -68,7 +68,7 @@ The content comprises 225 minutes of instructional modules followed by an additi
 
 
 Link to the LAB: 
-+ https://catalog.demo.redhat.com/workshop/4uyaex
++ https://catalog.demo.redhat.com/workshop/rmsek9
 + Password - OpenShift
 ---
 
